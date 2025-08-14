@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Registration</title>
+	<link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+
+	<div class="website_fixed_bar">
+		<a href="home.html">
+			Home
+		</a>
+	</div>
+
+	<div class="container">
+		<div class="card">
+			<div class="inner-box" id="card">
+				<div class="card-front">
+					
+					<a href="roleAsking.html">
+						<img src="reverse-button.svg" class="reverse-btn">
+					</a>
+
+					<h2>Login</h2>
+					
+					<form action="T-Login.php" method="post">
+						<input type="text" class="input-box" name="user" maxlength="20" placeholder="Your username" required>
+						<input type="password" class="input-box" name="password" maxlength="20" placeholder="Your password" required>
+						
+						<button type="submit" class="submit-btn">Login</button>
+					</form>
+
+					<button type="button" class="btn" onclick="openRegister()">I'm New Here</button>
+				</div>
+				<div class="card-back">
+					<a href="roleAsking.html">
+						<img src="reverse-button.svg" class="reverse-btn">
+					</a>
+
+					<h2>Register</h2>
+					
+					<form action="T-registration.php" method="post">
+						
+						<input type="text" class="input-box" name="user" maxlength="20" placeholder="Your username" required>
+						<input type="password" class="input-box" name="password" maxlength="20" placeholder="Your password" required>
+
+						<button type="submit" class="submit-btn" >Regist</button>
+					</form>
+
+					<button type="button" class="btn" onclick="openLogin()">I've an account</button>
+				</div>
+			</div>
+		</div>
+
+	</div>
+
+	<script>
+		const card = document.getElementById("card");
+		
+		function openRegister(){
+			card.style.transform = "rotateY(-180deg)";
+		}
+
+		function openLogin(){
+			card.style.transform = "rotateY(0deg)";
+		}
+		
+
+	</script>
+
+
+</body>
+
+
+
+</html>

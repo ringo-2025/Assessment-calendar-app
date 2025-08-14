@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Registration</title>
+	<link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+
+    <div class="website_fixed_bar">
+		<a href="home.html">
+			Home
+		</a>
+	</div>
+
+	<div class="container">
+		<div class="card">
+			<div class="inner-box" id="card">
+				<div class="card-front">
+					<h2>What is your role ?</h2>
+
+					<button type="button" class="btn" style="margin-top: 40px;" onclick="clickStudent()">Student</button>
+                    <button type="button" class="btn" style="margin-top: 40px;" onclick="clickTeacher()">Teacher</button>
+                    <button type="button" class="btn" style="margin-top: 40px;" onclick="clickGuest()">Guest</button>
+				</div>
+
+			</div>
+		</div>
+
+	</div>
+
+    <script>
+
+        function clickStudent(){
+            location.replace("StudentLogin.html");
+        }
+
+        function clickTeacher(){
+            location.replace("TeacherLogin.html");
+        }
+
+		function clickGuest(){
+			location.replace("G-Login.php");
+		}
+    </script>
+
+
+</body>
+
+
+
+</html>
